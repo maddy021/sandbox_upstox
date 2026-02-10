@@ -246,12 +246,17 @@ const placeOrder = async (req, res) => {
 
     console.log("Placing order:", orderData);
 
+    const {sandbox_token}=req.body
+    if(!sandbox_token){
+      sandbox_token=process.env.sandbox_token
+    }
+
     const response = await axios.post(
       "https://api-sandbox.upstox.com/v2/order/place",
       orderData,
       {
         headers: {
-          Authorization: authHeader,
+          Authorization: sandbox_token,
           "Content-Type": "application/json",
         },
       }
@@ -418,12 +423,17 @@ const sellOrders=async(req,res)=>{
 
     console.log("orders data",orderData);
 
+    const {sandbox_token}=req.body
+    if(!sandbox_token){
+      sandbox_token=process.env.sandbox_token
+    }
+
     const response = await axios.post(
       "https://api-sandbox.upstox.com/v2/order/place",
       orderData,
       {
         headers: {
-          Authorization: authHeader,
+          Authorization: sandbox_token,
           "Content-Type": "application/json",
         },
       }
