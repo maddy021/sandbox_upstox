@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "axios": "^1.13.2",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0",
+    "qs": "^6.14.0"
+  },
+  "name": "upstox",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ashishkumar667/upstox.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ashishkumar667/upstox/issues"
+  },
+  "homepage": "https://github.com/Ashishkumar667/upstox#readme"
+}
